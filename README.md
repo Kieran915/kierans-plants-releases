@@ -4,9 +4,19 @@
 
 Grow a row of golden ginkgos along a boulevard or give a single tree room to spread across a park. Kieran’s Plants adds **Japanese maple, Norway spruce, London plane, and ginkgo** to Minecraft Java Edition. Each tree grows around nearby buildings and trees.
 
-![Six golden ginkgo trees, from narrow street forms to a giant park tree](docs/ginkgo.png)
+## Tree guide
 
-*Ginkgo forms from left to right — Street Medium, Street Large, then Park Small, Medium, Large, and Giant. This preview uses the generated blocks with simulated lighting and textures.*
+Each plate shows two street trees and four park trees grown from the same set of six seeds. Click an image to see the block heights and seeds at full size. Each grid interval is five blocks. Textures and lighting are illustrative.
+
+[Japanese maple](docs/japanese-maple.png) · [Norway spruce](docs/norway-spruce.png) · [London plane](docs/london-plane.png) · [Ginkgo](docs/ginkgo.png)
+
+![Japanese maple with red foliage and spreading park crowns](docs/japanese-maple.png)
+
+![Norway spruce with tiered evergreen branches](docs/norway-spruce.png)
+
+![London plane with a forked trunk and a broad green crown](docs/london-plane.png)
+
+![Ginkgo with a golden canopy in six forms](docs/ginkgo.png)
 
 ## Installation
 
